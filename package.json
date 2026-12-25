@@ -1,15 +1,13 @@
 {
   "name": "paratrend-rubber-dashboard",
-  "version": "1.0.0",
   "private": true,
-  "engines": { "node": ">=18" },
-  "scripts": {
-    "start": "node server.js"
+  "version": "2.0.0",
+  "engines": {
+    "node": ">=20"
   },
-  "dependencies": {
-    "axios": "^1.7.0",
-    "cors": "^2.8.5",
-    "express": "^4.19.2",
-    "node-cron": "^3.0.3"
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js",
+    "refresh": "node update-prices.js"
   }
 }
